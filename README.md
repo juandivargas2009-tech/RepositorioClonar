@@ -1,3 +1,3 @@
 # RepositorioClonar
 
-Enviando archivo desde campus al reporsitorio remonto 
+Enviando un archivo  al repositorio remoto
